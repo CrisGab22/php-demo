@@ -1,0 +1,8 @@
+services:
+  php-web:
+    build: .
+    container_name: app-web
+    ports:
+      - "8080:80"
+    volumes:
+      - ./src:/var/www/html
